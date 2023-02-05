@@ -1,0 +1,16 @@
+# Testing requirements
+selenium
+requests
+pkginfo
+pytest
+pyfakefs
+werkzeug<2.1.0 # Breaks httpbin in newer versions
+pytest-httpbin
+pytest-httpserver
+flaky
+xmltodict
+tavern<2.0.0 # tavalidate does not support tavern 2.0.0+
+tavalidate
+importlib_metadata
+lxml
+black
